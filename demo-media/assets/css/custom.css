@@ -1,0 +1,12 @@
+.footer .footer-about .logo img {
+    width: 137px;
+    max-height: max-content;
+}
+
+.faq .faq-container .faq-item {
+    height: 58px;
+}
+
+.faq .faq-container .faq-item.faq-active {
+    height: auto;
+}

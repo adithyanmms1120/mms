@@ -1,0 +1,27 @@
+.footer .footer-about .logo img {
+    width: 137px;
+    max-height: max-content;
+}
+
+.faq .faq-container .faq-item {
+    height: 58px;
+}
+
+.faq .faq-container .faq-item.faq-active {
+    height: auto;
+}
+
+.whatsapp-container a {
+    position: fixed;
+    left: 15px;
+    bottom: 10px;
+    z-index: 99999;
+    border-radius: 50px;
+    transition: all 0.4s;
+}
+
+.whatsapp-container a img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+}
