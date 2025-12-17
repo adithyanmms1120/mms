@@ -45,7 +45,7 @@
                 <h4>Branch Office</h4>
                 <p>Civil Aerodrome  post, No. 97, Dr Jaganathanagar, Coimbatore - 641 014</p>
                 <p class="mt-4"><strong>Office Direct:</strong> <span> 0422-4772362</span></p>
-                <p class="mt-4"><strong>Office Mobile:</strong> <span> +91 96295 93615</span></p><br>
+                <p><strong>Office Mobile:</strong> <span> +91 96295 93615</span></p>
                 <p><strong>US Toll Free Number:</strong> <span> (+1) (888) 219 5755</span></p>
                 <p><strong>Email:</strong> <span>support@mediamaticstudio.com</span></p>
             </div>
@@ -70,9 +70,10 @@
 </div> -->
 
 <!-- Scroll Top -->
-<!-- <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
-    class="bi bi-arrow-up-short"></i>
-</a> -->
+<a href="#" id="scroll-top" class="scroll-top"  style="display:none;">
+    <i
+    class="bi bi-arrow-up-short" ></i>
+</a>
 <!-- WhatsApp Icon -->
 <div class="whatsapp-container">
     <a href="https://api.whatsapp.com/send?phone=919150160688&text=Hi" target="_blank">

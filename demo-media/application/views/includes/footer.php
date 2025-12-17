@@ -59,7 +59,7 @@
 </footer>
 
 <!-- Scroll Top -->
-<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+<a href="#" id="scroll-top" class="scroll-top"  style="display:none;"><i
         class="bi bi-arrow-up-short"></i></a>
 
 <!-- Preloader -->
